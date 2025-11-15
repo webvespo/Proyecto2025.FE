@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vespo.daniel\\source\\repos\\SistemaAlumnos.FE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AF7C24DE-DB6F-4881-8729-DC53B8D12280}|SistemaAlumnos.FE\\SistemaAlumnos.FE.csproj|c:\\users\\vespo.daniel\\source\\repos\\sistemaalumnos.fe\\sistemaalumnos.fe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF7C24DE-DB6F-4881-8729-DC53B8D12280}|SistemaAlumnos.FE\\SistemaAlumnos.FE.csproj|solutionrelative:sistemaalumnos.fe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF7C24DE-DB6F-4881-8729-DC53B8D12280}|SistemaAlumnos.FE\\SistemaAlumnos.FE.csproj|c:\\users\\vespo.daniel\\source\\repos\\sistemaalumnos.fe\\sistemaalumnos.fe\\service\\alumnoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF7C24DE-DB6F-4881-8729-DC53B8D12280}|SistemaAlumnos.FE\\SistemaAlumnos.FE.csproj|solutionrelative:sistemaalumnos.fe\\service\\alumnoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF7C24DE-DB6F-4881-8729-DC53B8D12280}|SistemaAlumnos.FE\\SistemaAlumnos.FE.csproj|c:\\users\\vespo.daniel\\source\\repos\\sistemaalumnos.fe\\sistemaalumnos.fe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF7C24DE-DB6F-4881-8729-DC53B8D12280}|SistemaAlumnos.FE\\SistemaAlumnos.FE.csproj|solutionrelative:sistemaalumnos.fe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF7C24DE-DB6F-4881-8729-DC53B8D12280}|SistemaAlumnos.FE\\SistemaAlumnos.FE.csproj|C:\\Users\\vespo.daniel\\source\\repos\\SistemaAlumnos.FE\\sistemaalumnos.fe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AF7C24DE-DB6F-4881-8729-DC53B8D12280}|SistemaAlumnos.FE\\SistemaAlumnos.FE.csproj|solutionrelative:sistemaalumnos.fe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vespo.daniel\\source\\repos\\SistemaAlumnos.FE\\SistemaAlumnos.FE\\Program.cs",
+              "RelativeDocumentMoniker": "SistemaAlumnos.FE\\Program.cs",
+              "ToolTip": "C:\\Users\\vespo.daniel\\source\\repos\\SistemaAlumnos.FE\\SistemaAlumnos.FE\\Program.cs",
+              "RelativeToolTip": "SistemaAlumnos.FE\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T03:16:46.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlumnoService.cs",
+              "DocumentMoniker": "C:\\Users\\vespo.daniel\\source\\repos\\SistemaAlumnos.FE\\SistemaAlumnos.FE\\Service\\AlumnoService.cs",
+              "RelativeDocumentMoniker": "SistemaAlumnos.FE\\Service\\AlumnoService.cs",
+              "ToolTip": "C:\\Users\\vespo.daniel\\source\\repos\\SistemaAlumnos.FE\\SistemaAlumnos.FE\\Service\\AlumnoService.cs",
+              "RelativeToolTip": "SistemaAlumnos.FE\\Service\\AlumnoService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T14:38:51.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\vespo.daniel\\source\\repos\\SistemaAlumnos.FE\\SistemaAlumnos.FE\\Form1.cs",
+              "RelativeDocumentMoniker": "SistemaAlumnos.FE\\Form1.cs",
+              "ToolTip": "C:\\Users\\vespo.daniel\\source\\repos\\SistemaAlumnos.FE\\SistemaAlumnos.FE\\Form1.cs",
+              "RelativeToolTip": "SistemaAlumnos.FE\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:37:11.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\vespo.daniel\\source\\repos\\SistemaAlumnos.FE\\SistemaAlumnos.FE\\Form1.cs",
+              "RelativeDocumentMoniker": "SistemaAlumnos.FE\\Form1.cs",
+              "ToolTip": "C:\\Users\\vespo.daniel\\source\\repos\\SistemaAlumnos.FE\\SistemaAlumnos.FE\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SistemaAlumnos.FE\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:28:11.6Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

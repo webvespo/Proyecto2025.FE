@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "thyU2vJVMcU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\vespo.daniel\\source\\repos\\SistemaAlumnos.FE\\SistemaAlumnos.FE\\SistemaAlumnos.FE.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vespo.daniel\\.nuget\\packages\\system.io.pipelines\\9.0.10\\system.io.pipelines.9.0.10.nupkg.sha512",
+    "C:\\Users\\vespo.daniel\\.nuget\\packages\\system.net.http.json\\9.0.10\\system.net.http.json.9.0.10.nupkg.sha512",
+    "C:\\Users\\vespo.daniel\\.nuget\\packages\\system.text.encodings.web\\9.0.10\\system.text.encodings.web.9.0.10.nupkg.sha512",
+    "C:\\Users\\vespo.daniel\\.nuget\\packages\\system.text.json\\9.0.10\\system.text.json.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}
