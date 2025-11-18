@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SistemaAlumnos.FE")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7d549b3612a54cc0b71770ad3e029e48d685f856")]
 [assembly: System.Reflection.AssemblyProductAttribute("SistemaAlumnos.FE")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SistemaAlumnos.FE")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -6,7 +6,7 @@ using System.Text.Json;
 using System.Threading.Tasks;
 using SistemaAlumnos.FE.Models;
 
-namespace SistemaAlumnos.FE.Service
+namespace SistemaAlumnos.FE.Services
 {
     public class AlumnoService
     {
@@ -16,20 +16,6 @@ namespace SistemaAlumnos.FE.Service
         {
             _httpClient = httpClient;
         }
-
-
-        // Clase Alumno (igual que en la API)
-        public class Alumno
-        {
-            public int Id { get; set; }
-            public string Nombre { get; set; }
-            public string Apellido { get; set; }
-            public string Legajo { get; set; }
-            public DateTime FechaNacimiento { get; set; }
-        }
-
-
-
 
         // Obtener lista de alumnos (GET)
         public async Task<List<Alumno>> ObtenerAlumnosAsync()

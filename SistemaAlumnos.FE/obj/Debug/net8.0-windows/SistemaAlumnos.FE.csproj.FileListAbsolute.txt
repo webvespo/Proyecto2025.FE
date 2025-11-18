@@ -21,3 +21,4 @@ C:\Users\vespo.daniel\source\repos\SistemaAlumnos.FE\SistemaAlumnos.FE\obj\Debug
 C:\Users\vespo.daniel\source\repos\SistemaAlumnos.FE\SistemaAlumnos.FE\obj\Debug\net8.0-windows\SistemaAlumnos.FE.pdb
 C:\Users\vespo.daniel\source\repos\SistemaAlumnos.FE\SistemaAlumnos.FE\obj\Debug\net8.0-windows\SistemaAlumnos.FE.genruntimeconfig.cache
 C:\Users\vespo.daniel\source\repos\SistemaAlumnos.FE\SistemaAlumnos.FE\obj\Debug\net8.0-windows\ref\SistemaAlumnos.FE.dll
+C:\Users\vespo.daniel\source\repos\SistemaAlumnos.FE\SistemaAlumnos.FE\obj\Debug\net8.0-windows\SistemaAlumnos.FE.sourcelink.json

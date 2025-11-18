@@ -1,7 +1,8 @@
 using System;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using SistemaAlumnos.FE.Service;
+using SistemaAlumnos.FE.Models;
+using SistemaAlumnos.FE.Services;
 
 namespace SistemaAlumnos.FE
 {
@@ -76,9 +77,11 @@ namespace SistemaAlumnos.FE
 
         private async void btnAgregar_Click(object sender, EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(txtNombre.Text) || string.IsNullOrWhiteSpace(txtApellido.Text))
+            if (string.IsNullOrWhiteSpace(txtNombre.Text) || 
+                string.IsNullOrWhiteSpace(txtApellido.Text) ||
+                string.IsNullOrWhiteSpace(txtLegajo.Text))
             {
-                MessageBox.Show("Nombre y Apellido son obligatorios");
+                MessageBox.Show("Nombre, Apellido y Legajo son obligatorios");
                 return;
             }
 
@@ -88,7 +91,7 @@ namespace SistemaAlumnos.FE
                 return;
             }
 
-            var nuevo = new AlumnoService.Alumno
+            var nuevo = new Alumno
             {
                 Nombre = txtNombre.Text,
                 Apellido = txtApellido.Text,
@@ -116,7 +119,15 @@ namespace SistemaAlumnos.FE
                 return;
             }
 
-            var actualizado = new AlumnoService.Alumno
+            if (string.IsNullOrWhiteSpace(txtNombre.Text) ||
+                string.IsNullOrWhiteSpace(txtApellido.Text) ||
+                string.IsNullOrWhiteSpace(txtLegajo.Text))
+            {
+                MessageBox.Show("Nombre, Apellido y Legajo son obligatorios");
+                return;
+            }
+
+            var actualizado = new Alumno
             {
                 Id = _idSeleccionado,
                 Nombre = txtNombre.Text,
